@@ -74,11 +74,18 @@ In this game, players will navigate through locations on a spring break getawayâ
 Use the following skeleton code as a starting point:
 
 ```java
+import java.util.ArrayList; // Player.java needs this line too
+
 class Location {
     String name;
     String description;
     ArrayList<Item> items = new ArrayList<>();
     ArrayList<Location> connections = new ArrayList<>();
+
+    public Location(String name, String description) {
+        this.name = name;
+        this.description = description;
+    }
     
     public void addConnection(Location location) {
         connections.add(location);
